@@ -1,11 +1,11 @@
-Administración del proyecto
+**Administración del proyecto**
 
 * Hoja de ruta
 
-Contribuir
+**Contribuir**
 
 * ¿Cómo contribuir?
 
-Documentación
+**Documentación**
 
 * Descarga masiva
