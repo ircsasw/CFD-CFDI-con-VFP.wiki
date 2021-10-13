@@ -1,5 +1,11 @@
-### Algo
+Administración del proyecto
 
-* Lorem...
-* Lorem...
-* Lorem...
+* Hoja de ruta
+
+Contribuir
+
+* ¿Cómo contribuir?
+
+Documentación
+
+* Descarga masiva
